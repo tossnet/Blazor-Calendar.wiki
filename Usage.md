@@ -30,4 +30,10 @@
 
 **Style :** (string) User styles, applied on top of the component's own classes and styles.
 
-**Class :** (string)User class names, separated by space.
+**Class :** (string) User class names, separated by space.
+
+**WeekDaysColor :** (string) default :"#FFF" background color of empty days
+
+**SaturdayColor :** (string) default :"#DBE4F2" Saturday background color
+
+**SundayColor :** (string) default :"#DBE4F2" Sundybackground color
