@@ -24,6 +24,35 @@
 
 ## Parameters
 
+**TasksList :** (List<BlazorCalendar.Models.Tasks>) nullable
+
+```
+public class Tasks
+{
+    public int ID { get; set; }
+    public DateTime DateStart { get; set; }
+    public DateTime DateEnd { get; set; }
+    public string Code { get; set; }
+    public string Caption { get; set; }
+    public string Color { get; set; }
+    public string ForeColor { get; set; }
+    public string Comment { get; set; }
+}
+```
+
+| Property | Description |
+| --------------- | --------------- |
+| **ID** | unique ID |
+|**Code** |  user coding |
+|**Caption**|  longer text |
+|**Color**|  backgroundcolor in Hexa format |
+|**ForeColor**|  font color in Hexa format |
+|**Comment**|  comment that will appear in the tooltip |
+
+
+***
+
+
 **FirstDate :** (DateTime) First column
 
 **Months :** (int) Number of column
