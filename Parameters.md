@@ -1,5 +1,3 @@
-## Parameters
-
 **TasksList :** (List<BlazorCalendar.Models.Tasks>) nullable
 
 ```
