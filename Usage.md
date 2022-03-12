@@ -21,3 +21,10 @@
 	}
 }
 ```
+
+## Parameters
+
+**FirstDate :** (DateTime) First column
+**Months :** (int) Number of column
+**Style :** (string) User styles, applied on top of the component's own classes and styles.
+**Class :** (string)User class names, separated by space.
