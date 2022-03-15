@@ -1,6 +1,7 @@
 
 
-```@using BlazorCalendar
+```razor
+@using BlazorCalendar
 @using BlazorCalendar.Models
 
 <AnnualCalendar FirstDate="today" Months="months"  TasksList="TasksList.ToArray()" />
