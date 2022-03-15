@@ -1,6 +1,6 @@
 **TasksList :** (List<BlazorCalendar.Models.Tasks>) nullable
 
-```
+```C#
 public class Tasks
 {
     public int ID { get; set; }
