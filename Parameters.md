@@ -39,4 +39,6 @@ public class Tasks
 
 **SaturdayColor :** (string) default :"#DBE4F2" Saturday background color
 
-**SundayColor :** (string) default :"#DBE4F2" Sundybackground color
+**SundayColor :** (string) default :"#DBE4F2" Sunday background color
+
+**HeaderStyle :** (string) User styles of column headers, applied on top of the component's own  styles.
