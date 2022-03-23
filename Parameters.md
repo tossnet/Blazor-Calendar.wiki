@@ -11,6 +11,7 @@ public class Tasks
     public string Color { get; set; }
     public string ForeColor { get; set; }
     public string Comment { get; set; }
+    public bool NotBeDraggable { get; set; }
 }
 ```
 
@@ -22,6 +23,7 @@ public class Tasks
 |**Color**|  backgroundcolor in Hexa format |
 |**ForeColor**|  font color in Hexa format |
 |**Comment**|  comment that will appear in the tooltip |
+|**NotBeDraggable**|  the task cannot be moved |
 
 
 ***
@@ -37,8 +39,8 @@ public class Tasks
 
 **WeekDaysColor :** (string) default :"#FFF" background color of empty days
 
-**SaturdayColor :** (string) default :"#DBE4F2" Saturday background color
+**SaturdayColor :** (string) default :"#ECF4FD" Saturday background color
 
-**SundayColor :** (string) default :"#DBE4F2" Sunday background color
+**SundayColor :** (string) default :"#DBE7F8" Sunday background color
 
 **HeaderStyle :** (string) User styles of column headers, applied on top of the component's own  styles.
