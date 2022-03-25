@@ -4,14 +4,11 @@
 @using BlazorCalendar
 @using BlazorCalendar.Models
 
-<CalendarContainer DisplayedView="DisplayedView.Annual"
-		FirstDate="today" TasksList="TasksList.ToArray()" >
+<CalendarContainer DisplayedView="DisplayedView.Annual" TasksList="TasksList.ToArray()" >
 	<AnnualView Months="months" />
 </CalendarContainer>
 
 @code{
-	private DateTime today = DateTime.Today;  
-	private int months = 12;
 	private List<Tasks> TasksList;
 
 	protected override void OnInitialized()
