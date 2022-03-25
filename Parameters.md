@@ -1,3 +1,4 @@
+# CalendarContainer parameters
 **TasksList :** (List<BlazorCalendar.Models.Tasks>) nullable
 
 ```C#
@@ -31,7 +32,18 @@ public class Tasks
 
 **FirstDate :** (DateTime) First column
 
-**Months :** (int) Number of column
+**DisplayedView :** (DisplayedView) view selector switch
+```C#
+public enum DisplayedView
+{
+    Annual = 0,
+    Monthly = 1
+}
+```
+
+***
+
+# Common view parameters
 
 **Style :** (string) User styles, applied on top of the component's own classes and styles.
 
@@ -44,3 +56,8 @@ public class Tasks
 **SundayColor :** (string) default :"#DBE7F8" Sunday background color
 
 **HeaderStyle :** (string) User styles of column headers, applied on top of the component's own  styles.
+
+
+# AnnualView parameters
+
+**Months :** (int) Number of column
