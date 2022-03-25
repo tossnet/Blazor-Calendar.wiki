@@ -4,7 +4,8 @@
 @using BlazorCalendar
 @using BlazorCalendar.Models
 
-<CalendarContainer FirstDate="today" TasksList="TasksList.ToArray()" >
+<CalendarContainer DisplayedView="DisplayedView.Annual"
+		FirstDate="today" TasksList="TasksList.ToArray()" >
 	<AnnualView Months="months" />
 </CalendarContainer>
 
